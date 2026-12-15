@@ -19,3 +19,24 @@
 
 .VPHomeHero .image-src { max-width: 420px; max-height: 340px; }
 .vp-doc img { border-radius: 16px; }
+
+.coverage-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin: 24px 0;
+}
+.coverage-gallery figure {
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 16px;
+  background: var(--vp-c-bg-soft);
+}
+.coverage-gallery h3 { margin-top: 0; }
+.coverage-gallery img { display: block; margin: 16px auto; max-width: 100%; height: auto; }
+.coverage-gallery figcaption { font-size: 14px; line-height: 1.7; color: var(--vp-c-text-2); }
+@media (max-width: 639px) {
+  .coverage-gallery { grid-template-columns: minmax(0, 1fr); }
+  .coverage-gallery figure { padding: 16px; }
+}

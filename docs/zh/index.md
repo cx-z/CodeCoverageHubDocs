@@ -11,8 +11,8 @@ hero:
       text: 开始接入
       link: /zh/guide/getting-started
     - theme: alt
-      text: 了解测试流程
-      link: /zh/#from-testing-to-review
+      text: 查看真实效果
+      link: /zh/guide/results
     - theme: alt
       text: GitHub 源码
       link: https://github.com/cx-z/CodeCoverageHub
@@ -30,6 +30,29 @@ features:
     link: /zh/gitlab/
     linkText: 配置 MR 覆盖率
 ---
+
+<script setup>
+import { withBase } from 'vitepress'
+</script>
+
+## 看见测试执行证据
+
+**经授权内部项目的真实 iOS / LLVM 结果。** 以下 MR 与 Web 截图相互对应，已裁剪并遮盖源码和身份信息。原项目不是公开示例仓库，本次未演示 Android。
+
+<div class="coverage-gallery">
+<figure>
+<h3>在 GitLab MR 中查看</h3>
+<img :src="withBase('/screenshots/ios-gitlab-lines.webp')" alt="真实 GitLab MR 行号区：第 64 行为已覆盖对勾，第 69、81、82 行为红色叉号，第 75 行为不可测量圆点；源码已遮盖。" width="300" height="577" loading="lazy">
+<figcaption>第 64 行存在适用覆盖证据；红叉表示覆盖不完整，为下一轮补测提供线索。GitLab diff 背景色仅表示新增/删除。</figcaption>
+</figure>
+<figure>
+<h3>在对应 Web 报告中追溯</h3>
+<img :src="withBase('/screenshots/ios-web-evidence.webp')" alt="同一文件的 Web 状态：当前 Build 与历史继承已覆盖，以及第 69、81、82 行的红色部分覆盖标签。" width="302" height="505" loading="lazy">
+<figcaption>第 39 行来自当前 Build，第 64 行来自校验通过的历史继承。部分覆盖仍属于未覆盖；No Hit Source 表示没有完整适用命中。</figcaption>
+</figure>
+</div>
+
+[查看完整报告与证据解读](./guide/results) · [开始 iOS 接入](./ios/) · [了解全部逐行状态](./guide/coverage-semantics)
 
 ## 从测试到代码评审 {#from-testing-to-review}
 

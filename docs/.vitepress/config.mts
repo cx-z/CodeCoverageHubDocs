@@ -10,6 +10,7 @@ function sidebar(zh: boolean): DefaultTheme.SidebarItem[] {
       text: zh ? '了解平台' : 'Understand the platform',
       items: [
         { text: zh ? '项目介绍' : 'Overview', link: `${prefix}/guide/overview` },
+        { text: zh ? '真实效果与证据' : 'Real results & evidence', link: `${prefix}/guide/results` },
         { text: zh ? '快速开始' : 'Getting started', link: `${prefix}/guide/getting-started` },
         { text: zh ? '整体架构' : 'Architecture', link: `${prefix}/architecture/overview` },
         { text: zh ? '覆盖率口径' : 'Coverage semantics', link: `${prefix}/guide/coverage-semantics` }

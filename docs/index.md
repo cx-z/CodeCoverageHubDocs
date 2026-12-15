@@ -11,8 +11,8 @@ hero:
       text: Get started
       link: /guide/getting-started
     - theme: alt
-      text: Follow the testing workflow
-      link: /#from-testing-to-review
+      text: See real results
+      link: /guide/results
     - theme: alt
       text: GitHub
       link: https://github.com/cx-z/CodeCoverageHub
@@ -30,6 +30,29 @@ features:
     link: /gitlab/
     linkText: Set up MR coverage
 ---
+
+<script setup>
+import { withBase } from 'vitepress'
+</script>
+
+## See the testing evidence
+
+**Real iOS / LLVM results, from an authorized internal project.** These matching MR and Web screenshots are cropped and redacted; source code and identities are hidden. This is not a public sample repository, and Android is not demonstrated here.
+
+<div class="coverage-gallery">
+<figure>
+<h3>In your GitLab MR</h3>
+<img :src="withBase('/screenshots/ios-gitlab-lines.webp')" alt="Real GitLab MR gutter with a covered check at line 64, red crosses at 69, 81 and 82, and a not-measurable dot at 75; source redacted." width="300" height="577" loading="lazy">
+<figcaption>Line 64 has applicable coverage. Red crosses mark incomplete coverage; they guide the next testing pass. GitLab's diff background colors mean additions/deletions.</figcaption>
+</figure>
+<figure>
+<h3>In the corresponding Web report</h3>
+<img :src="withBase('/screenshots/ios-web-evidence.webp')" alt="The same file in Web: Current Build and Historical Inheritance covered labels, plus red Partially Covered labels on lines 69, 81 and 82." width="302" height="505" loading="lazy">
+<figcaption>Line 39 uses Current Build evidence; line 64 uses validated Historical Inheritance. Partially Covered stays uncovered; No Hit Source means no complete applicable hit.</figcaption>
+</figure>
+</div>
+
+[View the full report and evidence explanation](./guide/results) · [Start iOS integration](./ios/) · [Read all line states](./guide/coverage-semantics)
 
 ## From testing to review
 

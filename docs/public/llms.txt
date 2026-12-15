@@ -5,6 +5,7 @@
 ## Documentation
 
 - [Overview](https://cx-z.github.io/CodeCoverageHubDocs/guide/overview.html)
+- [Real results and evidence](https://cx-z.github.io/CodeCoverageHubDocs/guide/results.html): redacted real iOS / LLVM MR and matching Web screenshots from an authorized private project; not a public replayable sample or an Android demonstration.
 - [Getting started](https://cx-z.github.io/CodeCoverageHubDocs/guide/getting-started.html)
 - [Architecture](https://cx-z.github.io/CodeCoverageHubDocs/architecture/overview.html)
 - [Coverage semantics](https://cx-z.github.io/CodeCoverageHubDocs/guide/coverage-semantics.html)
