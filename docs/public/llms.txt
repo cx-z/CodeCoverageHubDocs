@@ -1,0 +1,23 @@
+# CodeCoverageHub
+
+> An open-source runtime code coverage platform for iOS / LLVM and Android / JaCoCo. Collect locally during internal real-device testing, upload explicitly, analyze each immutable Build independently, and inspect Web or GitLab MR line coverage.
+
+## Documentation
+
+- [Overview](https://cx-z.github.io/CodeCoverageHubDocs/guide/overview.html)
+- [Getting started](https://cx-z.github.io/CodeCoverageHubDocs/guide/getting-started.html)
+- [Architecture](https://cx-z.github.io/CodeCoverageHubDocs/architecture/overview.html)
+- [Coverage semantics](https://cx-z.github.io/CodeCoverageHubDocs/guide/coverage-semantics.html)
+- [iOS / LLVM](https://cx-z.github.io/CodeCoverageHubDocs/ios/)
+- [Android / JaCoCo](https://cx-z.github.io/CodeCoverageHubDocs/android/)
+- [Server](https://cx-z.github.io/CodeCoverageHubDocs/server/)
+- [GitLab extension](https://cx-z.github.io/CodeCoverageHubDocs/gitlab/)
+- [Repositories and authoritative docs](https://cx-z.github.io/CodeCoverageHubDocs/resources.html)
+- [Support and roadmap](https://cx-z.github.io/CodeCoverageHubDocs/roadmap.html)
+- [Simplified Chinese](https://cx-z.github.io/CodeCoverageHubDocs/zh/)
+
+## Boundaries
+
+Android is limited to internal main-process Kotlin / Java Coverage Debug; Release / R8, Native, secondary processes and dynamic code are unsupported. Go is not implemented. Source availability does not establish artifact publication, host compatibility or actual deployment. Historical coverage requires source and compiler evidence; never merge profile / exec inputs across Builds. Coverage establishes execution, not business correctness.
+
+The website owns the unified user journey. Component repositories own exact APIs, version compatibility and implementation contracts. Follow selected-version component docs before integration.
